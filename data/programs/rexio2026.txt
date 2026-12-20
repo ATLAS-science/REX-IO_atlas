@@ -1,0 +1,12 @@
+# REX-IO 2026 (6th REX-IO), held with HPDC 2026
+# source: dblp (conf/hpdc); https://sites.google.com/view/rexio/agenda (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+CoDL: A Framework for Studying Cross-Component Interference in Deep Learning Training Pipelines | Druva Dhakshinamoorthy {Druva Dhakshinamoorthy Dblpdjaxbjga}; Ray A. O. Sinurat {Ray A. O. Sinurat Dblpdchxebjf}; Nikoli Dryden {Nikoli Dryden Dblpbeixbchd}; Arnab K. Paul {Arnab K. Paul Dblpbjbxdajd}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}
+I/O Optimisation at the Compiler Level: IOOpt | Adrian Jackson {Adrian Jackson Dblpibxcjhe}
+Analysis of I/O Subsystem Utilization on the Theta Supercomputer | Hari Teja Jajula {Hari Teja Jajula Dblpebgxbahi}; Purushotham V. Bangalore {Purushotham V. Bangalore Dblpdjxcaga}
+Lustre Query: Periodic Offline Metadata Monitoring from MDT Backups | Sohei Koyama {Sohei Koyama Dblpdcgxaahi}; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}
+Robust I/O Characterization of Machine Learning Workloads Across Performance Analysis Tools | Zoya Masih {Zoya Masih Dblpcigxifhb}; Radita Liem {Radita Liem Dblpdajxfdib}; Julian M. Kunkel {Julian M. Kunkel Dblpgbxbeai}
+Eliminating Python Overhead in Predictive Neural Compression: A Native C++/LibTorch Implementation of TEZip | Mina Yousef {Mina Yousef Dblpdjaxebac}; Amarjit Singh {Amarjit Singh Dblpbexdage}; Kento Sato {Kento Sato Dblphbxdagj}
+Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems | Karim Youssef {Karim Youssef Dblpeexjefg}; Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}; Neeraj Rajesh {Neeraj Rajesh Dblpcfixccjj}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}
+@keynote Why Is My I/O Slow? Rethinking Storage Systems for Explainability | Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}

@@ -1,0 +1,13 @@
+# REX-IO 2021 (1st REX-IO), held with CLUSTER 2021
+# source: https://sites.google.com/view/rexio/previous-editions/rex-io-2021/rex-io-2021-agenda; dblp (conf/cluster) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Trends, Challenges, and Potential Solutions in Scalable Storage and I/O | Suren Byna {Suren Byna Dblpifxbhie}
+A Scalability Study of Data Exchange in HPC Multi-component Workflows | Jie Yin {Jie Yin Dblpjhxddfi}; Atsushi Hori {Atsushi Hori Dblpibxhabh}; Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+The Case for Storage Optimization Decoupling in Deep Learning Frameworks | Ricardo Macedo {Ricardo Macedo Dblpbfjxjfed}; Cláudia Correia {Cláudia Correia Dblpdadxiaci}; Marco Dantas {Marco Dantas Dblpdadxidij}; Cláudia Brito {Cláudia Brito Dblpcajxgbic}; Weijia Xu {Weijia Xu Dblpgixeiig}; Yusuke Tanimura {Yusuke Tanimura Dblpbcxfhhj}; Jason Haga {Jason Haga Dblphixdfig}; João Paulo {João Paulo Dblpbcixfgjhyb}
+MONARCH: Hierarchical Storage Management for Deep Learning Frameworks | Marco Dantas {Marco Dantas Dblpdadxidij}; Diogo Leitão {Diogo Leitão Dblpdadxidef}; Cláudia Correia {Cláudia Correia Dblpdadxiaci}; Ricardo Macedo {Ricardo Macedo Dblpbfjxjfed}; Weijia Xu {Weijia Xu Dblpgixeiig}; João Paulo {João Paulo Dblpbcixfgjhyb}
+@invited How to leverage multi-tiered storage to accelerate I/O | Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}
+pMEMCPY: a simple, lightweight, and portable I/O library for storing data in persistent memory | Luke Logan {Luke Logan Dblpchaxdicj}; Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Scott Levy {Scott Levy Dblpbdcxbhbd}; Patrick M. Widener {Patrick M. Widener Dblpjexhedg}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}
+@invited Advanced data-driven frameworks to develop reproducible data science applications at scale | Rosa Filgueira {Rosa Filgueira Dblpdhxeghc}
+Parallel I/O Evaluation Techniques and Emerging HPC Workloads: A Perspective | Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}; Arnab Kumar Paul {Arnab K. Paul Dblpbjbxdajd}
+@panel Emerging HPC Workloads and the Future Direction of Parallel I/O Research | Arnab K. Paul {Arnab K. Paul Dblpbjbxdajd} [moderator]; Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda} [moderator]; Suren Byna {Suren Byna Dblpifxbhie}; Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}; Rosa Filgueira {Rosa Filgueira Dblpdhxeghc}; Ricardo Macedo {Ricardo Macedo Dblpbfjxjfed}

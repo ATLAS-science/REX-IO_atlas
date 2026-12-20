@@ -1,0 +1,15 @@
+# REX-IO 2024 (4th REX-IO), held with CLUSTER 2024
+# source: https://sites.google.com/view/rexio/previous-editions/rex-io-2024/rex-io-2024-agenda; dblp (conf/cluster) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Recent Trends in Ad-hoc HPC File Systems and Caching File Systems | Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}
+@invited Data in HPC: Data Optimization, Compression and Analysis | Kento Sato {Kento Sato Dblphbxdagj}
+@invited Unveiling I/O Insights of HPC Applications Using the Metric Proxy and FTIO | Ahmad Tarraf {Ahmad Tarraf Dblpcebxajgj}
+@invited Learning on the Edge: Unlocking the Storage Bottleneck with a Divide and Conquer Approach | Jalil Boukhobza {Jalil Boukhobza Dblpjexcfjd}
+@invited Measuring Mayhem, why current IO monitoring is not enough and what to do about it | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}
+@panel Emerging HPC Workloads and the Future Direction of Parallel I/O Research | Arnab K. Paul {Arnab K. Paul Dblpbjbxdajd} [moderator]; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}; Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Ahmad Tarraf {Ahmad Tarraf Dblpcebxajgj}; Jalil Boukhobza {Jalil Boukhobza Dblpjexcfjd}
+Enabling High-Throughput Parallel I/O in Particle-in-Cell Monte Carlo Simulations with openPMD and Darshan I/O Monitoring | Jeremy J. Williams {Jeremy J. Williams Dblpdfaxegbh}; Daniel Medeiros; Stefan Costea {Stefan Costea Dblpbjaxegba}; David Tskhakaya {David Tskhakaya Dblpcgxhjib}; Franz Poeschel {Franz Poeschel Dblpcibxcigb}; René Widera {René Widera Dblpbcbxbjef}; Axel Huebl {Axel Huebl Dblpbhgxffji}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}; Leon Kos {Leon Kos Dblpgdxhjib}; Ales Podolnik {Ales Podolnik Dblpdhfxbcdd}; Jakub Hromadka {Jakub Hromadka Dblpdibxeccf}; Tapish Narwal {Tapish Narwal Dblpdifxadjg}; Klaus Steiniger {Klaus Steiniger Dblpdaexdahj}; Michael Bussmann {Michael Bussmann Dblpgexefjh}; Erwin Laure {Erwin Laure Dblpbfxecca}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}
+Understanding Adaptable Storage for Diverse Workloads | Olga Kogiou {Olga Kogiou Dblpdgcxeeda}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}; Chen Wang; Weikuan Yu {Weikuan Yu Dblpfaxbifj}; Kathryn Mohror {Kathryn Mohror Dblpafxhhc}
+Object-Centric Data Management in HPC Workflows - A Case Study | Chen Wang {Chen Wang Dblpicxecagye}; Houjun Tang {Houjun Tang Dblpbjxiedi}; Jean Luca Bez {Jean Luca Bez Dblpbhhxceic}; Suren Byna {Suren Byna Dblpifxbhie}
+Studying the Effects of Asynchronous I/O on HPC I/O Patterns | Arnav Gupta {Arnav Gupta Dblpddfxcaig}; Druva Dhakshinamoorthy {Druva Dhakshinamoorthy Dblpdjaxbjga}; Arnab K. Paul {Arnab K. Paul Dblpbjbxdajd}
+Challenges in Understanding Metadata Performance: A Case of Metadata Analysis Using Score-P | Boris Kosmynin {Boris Kosmynin Dblpcgaxjbic}; Radita Liem {Radita Liem Dblpdajxfdib}

@@ -1,0 +1,13 @@
+# REX-IO 2022 (2nd REX-IO), held with CLUSTER 2022
+# source: https://sites.google.com/view/rexio/previous-editions/rex-io-2022/rex-io-2022-agenda; dblp (conf/cluster) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Organic HPC - Processing on Heterogeneous (Storage) Landscapes | Julian Kunkel {Julian Kunkel Dblpdajxfdhg}
+Protecting Metadata Servers From Harm Through Application-level I/O Control | Ricardo Macedo {Ricardo Macedo Dblpbfjxjfed}; Mariana Miranda {Mariana Miranda Dblpcjexafje}; Yusuke Tanimura {Yusuke Tanimura Dblpbcxfhhj}; Jason Haga {Jason Haga Dblphixdfig}; Amit Ruhela {Amit Ruhela Dblpabxbafec}; Stephen Lien Harrell {Stephen Lien Harrell Dblpbhfxgieb}; Richard Todd Evans {Richard Todd Evans Dblpbhexebfe}; João Paulo {João Paulo Dblpbcixfgjhyb}
+A Comprehensive I/O Knowledge Cycle for Modular and Automated HPC Workload Analysis | Zhaobin Zhu {Zhaobin Zhu Dblpddbxhgei}; Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}; Thomas Lippert {Thomas Lippert Dblpbdxfbfj}
+Assessment of the I/O and Storage Subsystem in Modular Supercomputing Architectures | Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}
+@invited PMEM and NVMe for storage: How do the Different Storage System Approaches Affect Performance? | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}
+@invited Towards Building a User Centric I/O Performance Tuning Workflow | Radita Liem {Radita Liem Dblpdajxfdib}
+@invited Scalable I/O for Node-local Storage in HPC for DL and Checkpointing Workloads | Awais Khan
+@invited Composing for Supercomputers: HPC, Data Services, and the Mochi Project | Matthieu Dorier {Matthieu Dorier Dblpeexjaic}
+@invited Challenges in Characterizing I/O in Large Scientific Workflows | Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}
