@@ -1,0 +1,8 @@
+# One row per edition of REX-IO. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2021	1	cluster	September 7, 2021	online (CLUSTER 2021, Portland, Oregon, USA)	https://sites.google.com/view/rexio/previous-editions/rex-io-2021/rex-io-2021-agenda
+2	2022	2	cluster	September 6, 2022	Heidelberg, Germany	https://sites.google.com/view/rexio/previous-editions/rex-io-2022/rex-io-2022-agenda
+3	2023	3	cluster	October 31, 2023	Santa Fe, New Mexico, USA	https://sites.google.com/view/rexio/previous-editions/rex-io-2023/rex-io-2023-agenda
+4	2024	4	cluster	September 24, 2024	Kobe, Japan	https://sites.google.com/view/rexio/previous-editions/rex-io-2024/rex-io-2024-agenda
+5	2025	5	cluster	September 2, 2025	Edinburgh, United Kingdom	https://sites.google.com/view/rexio/previous-editions/rex-io-2025/rex-io-2025-agenda
+6	2026	6	hpdc	July 13, 2026	Cleveland, Ohio, USA	https://sites.google.com/view/rexio/agenda

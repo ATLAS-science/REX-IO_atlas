@@ -1,0 +1,12 @@
+# REX-IO 2025 (5th REX-IO), held with CLUSTER 2025
+# source: https://sites.google.com/view/rexio/previous-editions/rex-io-2025/rex-io-2025-agenda; dblp (conf/cluster) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote I/O Simulation: From Resources to Complex Workloads | Frédéric Suter {Frédéric Suter Dblpggxddeb}
+@invited Data centric workflows: The Maestro Middleware in the Destination Earth Twin Engine | Utz-Uwe Haus {Utz-Uwe Haus Dblpebxbfcg}
+@invited Using objects for data storage in high-performance I/O | Adrian Jackson {Adrian Jackson Dblpibxcjhe}
+BBView: A View-Aware Burst-Buffer Mechanism for MPI-IO | Sohei Koyama {Sohei Koyama Dblpdcgxaahi}; Osamu Tatebe {Osamu Tatebe Dblpfbxdiac}
+Benchmarking Darshan and Recorder for HPC I/O Profiling and Tracing | Zhaobin Zhu {Zhaobin Zhu Dblpddbxhgei}; Leonie Derstroff {Leonie Derstroff Dblpebgxjehc}; Sarah Neuwirth {Sarah Neuwirth Dblpbgaxagda}
+Towards an Optimal IO500 Configuration: Literature Meets Empirical Evaluation | Hadi Ahmad {Hadi Ahmad Dblpebgxjccd}; Radita Liem {Radita Liem Dblpdajxfdib}; Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}
+Optimizing I/O for an Exascale Implicit Kinetic Plasma Simulation using the Rabbit Storage System | Ian Lumsden {Ian Lumsden Dblpcifxfgca}; Hariharan Devarajan {Hariharan Devarajan Dblpccaxhfaf}; Izzet Yildirim {Izzet Yildirim Dblpdgaxcieh}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}; Andong Hu {Andong Hu Dblpbhcxgdfd}; Ivy Peng {Ivy Peng Dblpbgfxaaid}; Luca Pennati {Luca Pennati Dblpeabxjgab}; Dewi Yokelson {Dewi Yokelson Dblpchbxeedh}; Stephanie Brink {Stephanie Brink Dblpcfcxegaf}; Olga Pearce {Olga Pearce Dblpdaxicba}; Tom Scogland {Tom Scogland Dblpccxgic}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; Gian Luca Delzanno {Gian Luca Delzanno Dblpeaxihbg}; Anthony Kougkas {Anthony Kougkas Dblpbgbxggha}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Michela Taufer {Michela Taufer Dblpfcxeade}
+@panel The I/O Horizon: Workloads, Storage, and What Comes Next | Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd} [moderator]; Frédéric Suter {Frédéric Suter Dblpggxddeb}; Utz-Uwe Haus {Utz-Uwe Haus Dblpebxbfcg}; Adrian Jackson {Adrian Jackson Dblpibxcjhe}
