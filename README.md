@@ -1,6 +1,6 @@
 # REX-IO Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/REX-IO_atlas/**
+**Open the atlas: https://atlas-science.github.io/REX-IO_atlas/**
 
 A map of the people of **REX-IO, the Workshop on Re-envisioning Extreme-Scale I/O for Emerging Hybrid HPC Workloads**: a workshop on reading and writing data (input/output, I/O) on the largest supercomputers.
 

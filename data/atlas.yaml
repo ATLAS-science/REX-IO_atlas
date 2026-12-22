@@ -3,8 +3,8 @@ id: rexio
 short: "REX-IO"
 name: "Workshop on Re-envisioning Extreme-Scale I/O for Emerging Hybrid HPC Workloads"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/REX-IO_atlas
-site: https://zebozebo702.github.io/REX-IO_atlas/
+repo: https://github.com/ATLAS-science/REX-IO_atlas
+site: https://atlas-science.github.io/REX-IO_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at REX-IO, the Workshop on Re-envisioning Extreme-Scale I/O for Emerging Hybrid HPC Workloads:
   a workshop on reading and writing data (input/output, I/O) on the largest supercomputers. It began in 2021 with IEEE CLUSTER (online) and met with CLUSTER every year until 2025; in 2026 it met with HPDC (Cleveland).
