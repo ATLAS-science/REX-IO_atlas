@@ -1,53 +1,53 @@
-edition,year,kind,title,people,session,programme
-1,2021,keynote,"Trends, Challenges, and Potential Solutions in Scalable Storage and I/O",Suren Byna,,rexio2021.txt
-1,2021,paper,A Scalability Study of Data Exchange in HPC Multi-component Workflows,Jie Yin; Atsushi Hori; Balazs Gerofi; Yutaka Ishikawa,,rexio2021.txt
-1,2021,paper,The Case for Storage Optimization Decoupling in Deep Learning Frameworks,Ricardo Macedo; Cláudia Correia; Marco Dantas; Cláudia Brito; Weijia Xu; Yusuke Tanimura; Jason Haga; João Paulo,,rexio2021.txt
-1,2021,paper,MONARCH: Hierarchical Storage Management for Deep Learning Frameworks,Marco Dantas; Diogo Leitão; Cláudia Correia; Ricardo Macedo; Weijia Xu; João Paulo,,rexio2021.txt
-1,2021,invited,How to leverage multi-tiered storage to accelerate I/O,Anthony Kougkas,,rexio2021.txt
-1,2021,paper,"pMEMCPY: a simple, lightweight, and portable I/O library for storing data in persistent memory",Luke Logan; Jay F. Lofstead; Scott Levy; Patrick M. Widener; Xian-He Sun; Anthony Kougkas,,rexio2021.txt
-1,2021,invited,Advanced data-driven frameworks to develop reproducible data science applications at scale,Rosa Filgueira,,rexio2021.txt
-1,2021,paper,Parallel I/O Evaluation Techniques and Emerging HPC Workloads: A Perspective,Sarah Neuwirth; Arnab K. Paul,,rexio2021.txt
-1,2021,panel,Emerging HPC Workloads and the Future Direction of Parallel I/O Research,Arnab K. Paul (moderator); Sarah Neuwirth (moderator); Suren Byna; Anthony Kougkas; Rosa Filgueira; Ricardo Macedo,,rexio2021.txt
-2,2022,keynote,Organic HPC - Processing on Heterogeneous (Storage) Landscapes,Julian Kunkel,,rexio2022.txt
-2,2022,paper,Protecting Metadata Servers From Harm Through Application-level I/O Control,Ricardo Macedo; Mariana Miranda; Yusuke Tanimura; Jason Haga; Amit Ruhela; Stephen Lien Harrell; Richard Todd Evans; João Paulo,,rexio2022.txt
-2,2022,paper,A Comprehensive I/O Knowledge Cycle for Modular and Automated HPC Workload Analysis,Zhaobin Zhu; Sarah Neuwirth; Thomas Lippert,,rexio2022.txt
-2,2022,paper,Assessment of the I/O and Storage Subsystem in Modular Supercomputing Architectures,Sarah Neuwirth,,rexio2022.txt
-2,2022,invited,PMEM and NVMe for storage: How do the Different Storage System Approaches Affect Performance?,Jay F. Lofstead,,rexio2022.txt
-2,2022,invited,Towards Building a User Centric I/O Performance Tuning Workflow,Radita Liem,,rexio2022.txt
-2,2022,invited,Scalable I/O for Node-local Storage in HPC for DL and Checkpointing Workloads,Awais Khan,,rexio2022.txt
-2,2022,invited,"Composing for Supercomputers: HPC, Data Services, and the Mochi Project",Matthieu Dorier,,rexio2022.txt
-2,2022,invited,Challenges in Characterizing I/O in Large Scientific Workflows,Hariharan Devarajan,,rexio2022.txt
-3,2023,keynote,HPC Storage: Adapting to Change,Philip H. Carns,,rexio2023.txt
-3,2023,talk,Accelerating I/O in Distributed Data Processing Systems with Apache Arrow CHFS,Sohei Koyama; Kohei Hiraga; Osamu Tatebe,,rexio2023.txt
-3,2023,talk,Does Varying BeeGFS Configuration Affect the I/O Performance of HPC Workloads?,Arnav Borkar; Joel Tony; Hari Vamsi K. N; Tushar Barman; Yash Bhisikar; Sreenath T. M.; Arnab K. Paul,,rexio2023.txt
-3,2023,talk,DAOS as HPC Storage: Exploring Interfaces,Adrian Jackson; Nicolau Manubens,,rexio2023.txt
-3,2023,paper,I/O-Aware Flushing for HPC Caching Filesystem,Osamu Tatebe; Kohei Hiraga; Hiroki Ohtsuji,,rexio2023.txt
-3,2023,paper,Mango-IO: I/O Metrics Consistency Analysis,Radita Liem; Sebastian Oeste; Jay F. Lofstead; Julian M. Kunkel,,rexio2023.txt
-3,2023,paper,An I/O Performance Evaluation of Varying CephFS Striping Patterns,Debasmita Biswas; Sarah Neuwirth; Arnab K. Paul; Ali Raza Butt,,rexio2023.txt
-4,2024,keynote,Recent Trends in Ad-hoc HPC File Systems and Caching File Systems,Osamu Tatebe,,rexio2024.txt
-4,2024,invited,"Data in HPC: Data Optimization, Compression and Analysis",Kento Sato,,rexio2024.txt
-4,2024,invited,Unveiling I/O Insights of HPC Applications Using the Metric Proxy and FTIO,Ahmad Tarraf,,rexio2024.txt
-4,2024,invited,Learning on the Edge: Unlocking the Storage Bottleneck with a Divide and Conquer Approach,Jalil Boukhobza,,rexio2024.txt
-4,2024,invited,"Measuring Mayhem, why current IO monitoring is not enough and what to do about it",Jay F. Lofstead,,rexio2024.txt
-4,2024,panel,Emerging HPC Workloads and the Future Direction of Parallel I/O Research,Arnab K. Paul (moderator); Osamu Tatebe; Jay F. Lofstead; Ahmad Tarraf; Jalil Boukhobza,,rexio2024.txt
-4,2024,paper,Enabling High-Throughput Parallel I/O in Particle-in-Cell Monte Carlo Simulations with openPMD and Darshan I/O Monitoring,Jeremy J. Williams; Daniel Medeiros; Stefan Costea; David Tskhakaya; Franz Poeschel; René Widera; Axel Huebl; Scott Klasky; Norbert Podhorszki; Leon Kos; Ales Podolnik; Jakub Hromadka; Tapish Narwal; Klaus Steiniger; Michael Bussmann; Erwin Laure; Stefano Markidis,,rexio2024.txt
-4,2024,paper,Understanding Adaptable Storage for Diverse Workloads,Olga Kogiou; Hariharan Devarajan; Chen Wang; Weikuan Yu; Kathryn Mohror,,rexio2024.txt
-4,2024,paper,Object-Centric Data Management in HPC Workflows - A Case Study,Chen Wang; Houjun Tang; Jean Luca Bez; Suren Byna,,rexio2024.txt
-4,2024,paper,Studying the Effects of Asynchronous I/O on HPC I/O Patterns,Arnav Gupta; Druva Dhakshinamoorthy; Arnab K. Paul,,rexio2024.txt
-4,2024,paper,Challenges in Understanding Metadata Performance: A Case of Metadata Analysis Using Score-P,Boris Kosmynin; Radita Liem,,rexio2024.txt
-5,2025,keynote,I/O Simulation: From Resources to Complex Workloads,Frédéric Suter,,rexio2025.txt
-5,2025,invited,Data centric workflows: The Maestro Middleware in the Destination Earth Twin Engine,Utz-Uwe Haus,,rexio2025.txt
-5,2025,invited,Using objects for data storage in high-performance I/O,Adrian Jackson,,rexio2025.txt
-5,2025,paper,BBView: A View-Aware Burst-Buffer Mechanism for MPI-IO,Sohei Koyama; Osamu Tatebe,,rexio2025.txt
-5,2025,paper,Benchmarking Darshan and Recorder for HPC I/O Profiling and Tracing,Zhaobin Zhu; Leonie Derstroff; Sarah Neuwirth,,rexio2025.txt
-5,2025,paper,Towards an Optimal IO500 Configuration: Literature Meets Empirical Evaluation,Hadi Ahmad; Radita Liem; Jay F. Lofstead,,rexio2025.txt
-5,2025,paper,Optimizing I/O for an Exascale Implicit Kinetic Plasma Simulation using the Rabbit Storage System,Ian Lumsden; Hariharan Devarajan; Izzet Yildirim; Stefano Markidis; Andong Hu; Ivy Peng; Luca Pennati; Dewi Yokelson; Stephanie Brink; Olga Pearce; Tom Scogland; Bronis R. de Supinski; Gian Luca Delzanno; Anthony Kougkas; Xian-He Sun; Michela Taufer,,rexio2025.txt
-5,2025,panel,"The I/O Horizon: Workloads, Storage, and What Comes Next",Jay F. Lofstead (moderator); Frédéric Suter; Utz-Uwe Haus; Adrian Jackson,,rexio2025.txt
-6,2026,paper,CoDL: A Framework for Studying Cross-Component Interference in Deep Learning Training Pipelines,Druva Dhakshinamoorthy; Ray A. O. Sinurat; Nikoli Dryden; Arnab K. Paul; Hariharan Devarajan,,rexio2026.txt
-6,2026,paper,I/O Optimisation at the Compiler Level: IOOpt,Adrian Jackson,,rexio2026.txt
-6,2026,paper,Analysis of I/O Subsystem Utilization on the Theta Supercomputer,Hari Teja Jajula; Purushotham V. Bangalore,,rexio2026.txt
-6,2026,paper,Lustre Query: Periodic Offline Metadata Monitoring from MDT Backups,Sohei Koyama; Osamu Tatebe,,rexio2026.txt
-6,2026,paper,Robust I/O Characterization of Machine Learning Workloads Across Performance Analysis Tools,Zoya Masih; Radita Liem; Julian M. Kunkel,,rexio2026.txt
-6,2026,paper,Eliminating Python Overhead in Predictive Neural Compression: A Native C++/LibTorch Implementation of TEZip,Mina Yousef; Amarjit Singh; Kento Sato,,rexio2026.txt
-6,2026,paper,Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems,Karim Youssef; Sarah Neuwirth; Neeraj Rajesh; Hariharan Devarajan,,rexio2026.txt
-6,2026,keynote,Why Is My I/O Slow? Rethinking Storage Systems for Explainability,Hariharan Devarajan,,rexio2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2021,keynote,"Trends, Challenges, and Potential Solutions in Scalable Storage and I/O",Suren Byna,,,rexio2021.txt
+1,2021,paper,A Scalability Study of Data Exchange in HPC Multi-component Workflows,Jie Yin; Atsushi Hori; Balazs Gerofi; Yutaka Ishikawa,,,rexio2021.txt
+1,2021,paper,The Case for Storage Optimization Decoupling in Deep Learning Frameworks,Ricardo Macedo; Cláudia Correia; Marco Dantas; Cláudia Brito; Weijia Xu; Yusuke Tanimura; Jason Haga; João Paulo,,,rexio2021.txt
+1,2021,paper,MONARCH: Hierarchical Storage Management for Deep Learning Frameworks,Marco Dantas; Diogo Leitão; Cláudia Correia; Ricardo Macedo; Weijia Xu; João Paulo,,,rexio2021.txt
+1,2021,invited,How to leverage multi-tiered storage to accelerate I/O,Anthony Kougkas,,,rexio2021.txt
+1,2021,paper,"pMEMCPY: a simple, lightweight, and portable I/O library for storing data in persistent memory",Luke Logan; Jay F. Lofstead; Scott Levy; Patrick M. Widener; Xian-He Sun; Anthony Kougkas,,,rexio2021.txt
+1,2021,invited,Advanced data-driven frameworks to develop reproducible data science applications at scale,Rosa Filgueira,,,rexio2021.txt
+1,2021,paper,Parallel I/O Evaluation Techniques and Emerging HPC Workloads: A Perspective,Sarah Neuwirth; Arnab K. Paul,,,rexio2021.txt
+1,2021,panel,Emerging HPC Workloads and the Future Direction of Parallel I/O Research,Arnab K. Paul (moderator); Sarah Neuwirth (moderator); Suren Byna; Anthony Kougkas; Rosa Filgueira; Ricardo Macedo,,,rexio2021.txt
+2,2022,keynote,Organic HPC - Processing on Heterogeneous (Storage) Landscapes,Julian Kunkel,,,rexio2022.txt
+2,2022,paper,Protecting Metadata Servers From Harm Through Application-level I/O Control,Ricardo Macedo; Mariana Miranda; Yusuke Tanimura; Jason Haga; Amit Ruhela; Stephen Lien Harrell; Richard Todd Evans; João Paulo,,,rexio2022.txt
+2,2022,paper,A Comprehensive I/O Knowledge Cycle for Modular and Automated HPC Workload Analysis,Zhaobin Zhu; Sarah Neuwirth; Thomas Lippert,,,rexio2022.txt
+2,2022,paper,Assessment of the I/O and Storage Subsystem in Modular Supercomputing Architectures,Sarah Neuwirth,,,rexio2022.txt
+2,2022,invited,PMEM and NVMe for storage: How do the Different Storage System Approaches Affect Performance?,Jay F. Lofstead,,,rexio2022.txt
+2,2022,invited,Towards Building a User Centric I/O Performance Tuning Workflow,Radita Liem,,,rexio2022.txt
+2,2022,invited,Scalable I/O for Node-local Storage in HPC for DL and Checkpointing Workloads,Awais Khan,,,rexio2022.txt
+2,2022,invited,"Composing for Supercomputers: HPC, Data Services, and the Mochi Project",Matthieu Dorier,,,rexio2022.txt
+2,2022,invited,Challenges in Characterizing I/O in Large Scientific Workflows,Hariharan Devarajan,,,rexio2022.txt
+3,2023,keynote,HPC Storage: Adapting to Change,Philip H. Carns,,,rexio2023.txt
+3,2023,talk,Accelerating I/O in Distributed Data Processing Systems with Apache Arrow CHFS,Sohei Koyama; Kohei Hiraga; Osamu Tatebe,,,rexio2023.txt
+3,2023,talk,Does Varying BeeGFS Configuration Affect the I/O Performance of HPC Workloads?,Arnav Borkar; Joel Tony; Hari Vamsi K. N; Tushar Barman; Yash Bhisikar; Sreenath T. M.; Arnab K. Paul,,,rexio2023.txt
+3,2023,talk,DAOS as HPC Storage: Exploring Interfaces,Adrian Jackson; Nicolau Manubens,,,rexio2023.txt
+3,2023,paper,I/O-Aware Flushing for HPC Caching Filesystem,Osamu Tatebe; Kohei Hiraga; Hiroki Ohtsuji,,,rexio2023.txt
+3,2023,paper,Mango-IO: I/O Metrics Consistency Analysis,Radita Liem; Sebastian Oeste; Jay F. Lofstead; Julian M. Kunkel,,,rexio2023.txt
+3,2023,paper,An I/O Performance Evaluation of Varying CephFS Striping Patterns,Debasmita Biswas; Sarah Neuwirth; Arnab K. Paul; Ali Raza Butt,,,rexio2023.txt
+4,2024,keynote,Recent Trends in Ad-hoc HPC File Systems and Caching File Systems,Osamu Tatebe,,,rexio2024.txt
+4,2024,invited,"Data in HPC: Data Optimization, Compression and Analysis",Kento Sato,,,rexio2024.txt
+4,2024,invited,Unveiling I/O Insights of HPC Applications Using the Metric Proxy and FTIO,Ahmad Tarraf,,,rexio2024.txt
+4,2024,invited,Learning on the Edge: Unlocking the Storage Bottleneck with a Divide and Conquer Approach,Jalil Boukhobza,,,rexio2024.txt
+4,2024,invited,"Measuring Mayhem, why current IO monitoring is not enough and what to do about it",Jay F. Lofstead,,,rexio2024.txt
+4,2024,panel,Emerging HPC Workloads and the Future Direction of Parallel I/O Research,Arnab K. Paul (moderator); Osamu Tatebe; Jay F. Lofstead; Ahmad Tarraf; Jalil Boukhobza,,,rexio2024.txt
+4,2024,paper,Enabling High-Throughput Parallel I/O in Particle-in-Cell Monte Carlo Simulations with openPMD and Darshan I/O Monitoring,Jeremy J. Williams; Daniel Medeiros; Stefan Costea; David Tskhakaya; Franz Poeschel; René Widera; Axel Huebl; Scott Klasky; Norbert Podhorszki; Leon Kos; Ales Podolnik; Jakub Hromadka; Tapish Narwal; Klaus Steiniger; Michael Bussmann; Erwin Laure; Stefano Markidis,,,rexio2024.txt
+4,2024,paper,Understanding Adaptable Storage for Diverse Workloads,Olga Kogiou; Hariharan Devarajan; Chen Wang; Weikuan Yu; Kathryn Mohror,,,rexio2024.txt
+4,2024,paper,Object-Centric Data Management in HPC Workflows - A Case Study,Chen Wang; Houjun Tang; Jean Luca Bez; Suren Byna,,,rexio2024.txt
+4,2024,paper,Studying the Effects of Asynchronous I/O on HPC I/O Patterns,Arnav Gupta; Druva Dhakshinamoorthy; Arnab K. Paul,,,rexio2024.txt
+4,2024,paper,Challenges in Understanding Metadata Performance: A Case of Metadata Analysis Using Score-P,Boris Kosmynin; Radita Liem,,,rexio2024.txt
+5,2025,keynote,I/O Simulation: From Resources to Complex Workloads,Frédéric Suter,,,rexio2025.txt
+5,2025,invited,Data centric workflows: The Maestro Middleware in the Destination Earth Twin Engine,Utz-Uwe Haus,,,rexio2025.txt
+5,2025,invited,Using objects for data storage in high-performance I/O,Adrian Jackson,,,rexio2025.txt
+5,2025,paper,BBView: A View-Aware Burst-Buffer Mechanism for MPI-IO,Sohei Koyama; Osamu Tatebe,,,rexio2025.txt
+5,2025,paper,Benchmarking Darshan and Recorder for HPC I/O Profiling and Tracing,Zhaobin Zhu; Leonie Derstroff; Sarah Neuwirth,,,rexio2025.txt
+5,2025,paper,Towards an Optimal IO500 Configuration: Literature Meets Empirical Evaluation,Hadi Ahmad; Radita Liem; Jay F. Lofstead,,,rexio2025.txt
+5,2025,paper,Optimizing I/O for an Exascale Implicit Kinetic Plasma Simulation using the Rabbit Storage System,Ian Lumsden; Hariharan Devarajan; Izzet Yildirim; Stefano Markidis; Andong Hu; Ivy Peng; Luca Pennati; Dewi Yokelson; Stephanie Brink; Olga Pearce; Tom Scogland; Bronis R. de Supinski; Gian Luca Delzanno; Anthony Kougkas; Xian-He Sun; Michela Taufer,,,rexio2025.txt
+5,2025,panel,"The I/O Horizon: Workloads, Storage, and What Comes Next",Jay F. Lofstead (moderator); Frédéric Suter; Utz-Uwe Haus; Adrian Jackson,,,rexio2025.txt
+6,2026,paper,CoDL: A Framework for Studying Cross-Component Interference in Deep Learning Training Pipelines,Druva Dhakshinamoorthy; Ray A. O. Sinurat; Nikoli Dryden; Arnab K. Paul; Hariharan Devarajan,,,rexio2026.txt
+6,2026,paper,I/O Optimisation at the Compiler Level: IOOpt,Adrian Jackson,,,rexio2026.txt
+6,2026,paper,Analysis of I/O Subsystem Utilization on the Theta Supercomputer,Hari Teja Jajula; Purushotham V. Bangalore,,,rexio2026.txt
+6,2026,paper,Lustre Query: Periodic Offline Metadata Monitoring from MDT Backups,Sohei Koyama; Osamu Tatebe,,,rexio2026.txt
+6,2026,paper,Robust I/O Characterization of Machine Learning Workloads Across Performance Analysis Tools,Zoya Masih; Radita Liem; Julian M. Kunkel,,,rexio2026.txt
+6,2026,paper,Eliminating Python Overhead in Predictive Neural Compression: A Native C++/LibTorch Implementation of TEZip,Mina Yousef; Amarjit Singh; Kento Sato,,,rexio2026.txt
+6,2026,paper,Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems,Karim Youssef; Sarah Neuwirth; Neeraj Rajesh; Hariharan Devarajan,,,rexio2026.txt
+6,2026,keynote,Why Is My I/O Slow? Rethinking Storage Systems for Explainability,Hariharan Devarajan,,,rexio2026.txt
